@@ -12,7 +12,7 @@ Approach:
 Binary search the sorted letters array. When the middle letter is greater
 than target, record it as a candidate and keep searching the left half for
 a smaller valid candidate. Otherwise move right. If no letter is greater,
-the default answer letters[0] (wrap-around) is returned.
+the default answer letters[0] is returned.
 
 Time Complexity:
 O(log n)
