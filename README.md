@@ -54,9 +54,9 @@ Every solution begins with a documentation block describing the problem, difficu
 
 | Language | Easy | Medium | Hard | Total |
 |:---------|-----:|-------:|-----:|------:|
-| Java     | 2 | 0 | 0 | 2 |
+| Java     | 14 | 0 | 0 | 14 |
 | SQL      | 0 | 0 | 0 | 0 |
-| **Total** | **2** | **0** | **0** | **2** |
+| **Total** | **14** | **0** | **0** | **14** |
 
 Update this table whenever a new accepted solution is added.
 

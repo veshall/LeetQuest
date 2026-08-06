@@ -32,7 +32,6 @@ public class SinglyLinkedList{
         if(tail == null){
             tail = head;
         }
-
         size++;
     }
 
@@ -41,7 +40,7 @@ public class SinglyLinkedList{
         if(tail == null){
             return insertFirst(val);
         }
-        Node node = new Node(val)
+        Node node = new Node(val);
         tail.next = node;
         tail = node;
         size++;
@@ -62,7 +61,7 @@ public class SinglyLinkedList{
             temp = temp.next;
         }
 
-        Node node = new Node(val , temp.next)
+        Node node = new Node(val , temp.next);
         temp.next = node;
         size++;
     }
