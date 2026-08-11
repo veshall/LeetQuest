@@ -13,7 +13,7 @@ This repository should remain clean, organized, scalable, and easy to navigate.
 # Repository Goals
 
 - Store accepted LeetCode solutions.
-- Organize solutions by problem type and topic.
+- Organize solutions by language and topic.
 - Keep every solution well documented.
 - Track learning progress.
 - Build a portfolio that demonstrates problem-solving skills.
@@ -27,15 +27,22 @@ Initially:
 - Java
 - SQL
 
-The structure should allow adding language-specific subdivisions in the future if needed.
+The structure should allow adding other languages in the future without major changes.
 
-Java is used for DSA solutions, while SQL solutions are grouped separately.
+Example:
+
+```
+Java/
+SQL/
+JavaScript/
+Python/
+```
 
 ---
 
 # Folder Organization
 
-Organize DSA problems by topic and SQL problems by difficulty.
+Organize problems by topic rather than by difficulty.
 
 Example:
 
@@ -46,18 +53,31 @@ LeetQuest/
 ├── LICENSE
 ├── .gitignore
 
-├── Solutions
-│   ├── DSA
-│   │   ├── Arrays
-│   │   ├── Binary Search
-│   │   ├── Linked List
-│   │   ├── Recursion
-│   │   ├── Strings
-│   │   └── Two Pointers
-│   └── SQL
-│       ├── Easy
-│       ├── Medium
-│       └── Hard
+├── Java
+│   ├── Arrays
+│   ├── Strings
+│   ├── Binary Search
+│   ├── Hashing
+│   ├── Two Pointers
+│   ├── Sliding Window
+│   ├── Linked List
+│   ├── Stack
+│   ├── Queue
+│   ├── Trees
+│   ├── BST
+│   ├── Heaps
+│   ├── Graphs
+│   ├── Greedy
+│   ├── Recursion
+│   ├── Backtracking
+│   ├── Dynamic Programming
+│   ├── Bit Manipulation
+│   └── Math
+
+├── SQL
+│   ├── Easy
+│   ├── Medium
+│   └── Hard
 
 └── Resources
     ├── Notes
@@ -80,13 +100,13 @@ Each solution file should follow:
 Examples:
 
 ```
-Solutions/DSA/Binary Search/0035_Search_Insert_Position.java
+0035_Search_Insert_Position.java
 
-Solutions/DSA/Binary Search/0069_Sqrt_x.java
+0069_Sqrt_x.java
 
-Solutions/DSA/Binary Search/0153_Find_Minimum_in_Rotated_Sorted_Array.java
+0153_Find_Minimum_in_Rotated_Sorted_Array.java
 
-Solutions/SQL/Easy/1211_Queries_Quality_and_Percentage.sql
+1211_Queries_Quality_and_Percentage.sql
 ```
 
 Use underscores instead of spaces.
@@ -225,7 +245,7 @@ Fix
 
 The repository should make it easy to:
 
-- Add language-specific subdivisions when needed.
+- Add new languages.
 - Add new topics.
 - Add reusable templates.
 - Add notes.
